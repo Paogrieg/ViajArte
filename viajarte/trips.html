@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIAJARTE | TRIPS</title>
+    <!-- Styles -->
+     <link rel="stylesheet" href="./CSS/styles.css">
+     <link rel="stylesheet" href="./CSS/mediaQuerys.css">
+     <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=BBH+Sans+Bogle&family=Bebas+Neue&family=Doto:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- JavaScript -->
+    <script defer src="JS/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo"></div>
+        <div class="bars" id="menu-toggle">☰</div>
+        <nav class="nav-bar" id="nav-bar">
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i>Home</a></li>
+                <li><a href="#trips" class="active"><i class="fa-solid fa-plane-departure"></i>Trips</a></li>
+                <li><a href="#"><i class="fa-solid fa-users"></i>About Us</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-to-bracket"></i>Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="search-bar">
+        <input type="text" name="" id="sTrips" placeholder="Search Trips">
+        <button class="s-button"><i class="fa fa-magnifying-glass-location"></i></button>
+    </section>
+    <section class="principal-trips" id="trips"></section>
+    <section class="destinations">
+        <div class="card">
+                <img src="./IMG/3.webp" alt="London" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>England</span>
+                <div class="card-footer">
+                    <h3>London</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/4.webp" alt="Paris" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Francia</span>
+                <div class="card-footer">
+                    <h3>París</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/1.webp" alt="London" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Greece</span>
+                <div class="card-footer">
+                    <h3>Santorini</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/5.webp" alt="Cusco" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Perú</span>
+                <div class="card-footer">
+                    <h3>Cusco</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/6.webp" alt="Petra" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Jordania</span>
+                <div class="card-footer">
+                    <h3>Petra</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/7.webp" alt="Merida" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Yucatán</span>
+                <div class="card-footer">
+                    <h3>Merida</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/8.webp" alt="ALHaram" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Egypt</span>
+                <div class="card-footer">
+                    <h3>Al Haram</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/9.webp" alt="Agra" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>India</span>
+                <div class="card-footer">
+                    <h3>Agra</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/10.webp" alt="Granada" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Spain</span>
+                <div class="card-footer">
+                    <h3>Granada</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./IMG/11.webp" alt="Roma" class="card-img" loading="lazy">
+                <span class="country-badge"><i class="fa-solid fa-location-dot"></i>Italy</span>
+                <div class="card-footer">
+                    <h3>Roma</h3>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="action-bar">
+                        <span class="save-btn"><i class="fa-regular fa-bookmark"></i>Book Now</span>
+                    </div>
+                </div>
+            </div>
+    </section>
+</body>
+</html>

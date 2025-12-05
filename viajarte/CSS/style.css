@@ -1,0 +1,30 @@
+.principal-section{
+    background-image: url('../IMG/slide.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin: 20px auto;
+    border-radius: 25px;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #F4FFF8;
+    font-family: "BBH Sans Bogle", sans-serif;
+    font-display: swap;
+    z-index: 1000;
+    top: 0;
+}
+.lead{
+    color:#082a4a;
+}
+.btn .btn-primary{
+    border-radius: 50px;
+}

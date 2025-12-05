@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: 'Inter', sans-serif;
+
+}
+body{
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background: linear-gradient(135deg,#023058,#145C9E);
+}
+.loginCard{
+    background-color: #F4FFF8;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    overflow: hidden ;  
+}
+.loginCard::before{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: #f4d109;
+}
+.logoArea{
+     background-image: url('../IMG/Viajarte_logo.webp');
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: center;
+   width: 250px;
+   height: 100px;
+   margin-left: 25px;
+}
+.inputGroup{
+    margin: 1.2rem ;
+    text-align: left;
+}
+.inputGroup label{
+    display: block;
+    margin-bottom: 5px;
+    color: #161616;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.inputF{
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #145C9E;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background-color: #f9f9f9;
+}
+.inputF:focus{
+    border-color: #f4d109;
+    outline: none;
+    background-color: #fff;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-bottom: 1.5px;
+    color: #777777;
+}
+.options a{
+    color: #145C9E;
+    text-decoration: none;
+    font-weight: 600
+}
+.options a:hover{
+    text-decoration: underline;
+}
+.loginBtn{
+    width: 100%;
+    padding: 12px;
+    background-color: #f4d109;
+    color: #004e92;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+}
+.loginBtn:hover{
+    background-color: #e6c107;
+    transform: translateY(-3px);
+}
+.signUp{
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #777777;
+}
+.signUp a{
+    color: #145C9E;
+    text-decoration: none;
+    font-weight: 700;
+}

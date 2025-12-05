@@ -1,0 +1,66 @@
+/* Reglas de diseño para telefono */
+@media(max-width: 760px){
+    header{
+        flex-wrap: wrap;
+    }
+    .logo{
+        width: 150px;
+        height: 60px;
+        margin-left: -60px;
+    }
+    .bars{
+        display: block;
+    }
+    .nav-bar{
+        display: none;
+        width: 100%;
+        background-color: #F4FFF8B3;
+        text-align: center;
+        border-radius: 0 0 20px 20px;
+        z-index: 10;
+    }
+    .nav-bar.active{
+        display: block;
+    }
+    .nav-bar ul{
+        flex-direction: column;
+    }
+    .nav-bar li a{
+        display: block;
+        margin: 10px 0;
+    }
+    /*Principal Section*/
+    .principal-section{
+        height: 400px;
+        z-index: 5;
+    }
+    .search-card{
+        width: 80%;
+        height: 80%;
+        flex-direction: row;
+        align-items: stretch;
+        text-align: left;
+        padding: 25px 15px;
+    }
+    .principal-group{
+        width: 100%;
+    }
+    .search-btn{
+        align-self: center;
+        margin-top: 10px;
+    }
+    .card{
+        width: 80%;
+        height: 80%;
+    }
+    /*TRAVELS PAGE*/
+    .search-bar{
+        width: 90%;
+        flex-direction: row;
+        border-radius: 20px;
+    }
+    .s-button{
+        width: 50px;
+        height: 50px;
+    }
+}
